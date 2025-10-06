@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jane Doe | Senior Software Developer CV</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Font Setup */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9; /* Slate-100 */
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#1e40af', /* Blue-800 */
+                        'secondary-slate': '#475569', /* Slate-600 */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen p-4 md:p-8">
+
+    <!-- Main Container: Centered and constrained width -->
+    <div id="cv-container" class="max-w-4xl mx-auto bg-white shadow-xl rounded-xl overflow-hidden">
+
+        <!-- Header Section -->
+        <header class="bg-primary-blue text-white p-6 md:p-8 text-center rounded-t-xl">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-1">A.Anduul</h1>
+            <p class="text-xl md:text-2xl font-light opacity-90">Code Developer</p>
+            <!-- Contact Info Row -->
+            <div class="flex flex-wrap justify-center mt-3 text-sm space-x-4 md:space-x-8">
+                <span class="flex items-center">
+                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    anduulanduul@gmail.com
+                </span>
+                <span class="flex items-center">
+                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    +976 99590499
+                </span>
+                <span class="flex items-center">
+                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    linkedin.com/in/anduul
+                </span>
+            </div>
+        </header>
+
+        <!-- Main Content Layout (Grid on large screens) -->
+        <div class="p-6 md:p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Left Column: Skills & Education (2/3 width on mobile, 1/3 on desktop) -->
+            <aside class="md:col-span-1 space-y-8">
+                
+                <!-- Skills Section -->
+                <section>
+                    <h2 class="text-2xl font-bold border-b-2 border-primary-blue pb-2 mb-4 text-secondary-slate">Technical Skills</h2>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-200 text-gray-800 text-sm font-medium rounded-full">React</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-800 text-sm font-medium rounded-full">Node.js</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-800 text-sm font-medium rounded-full">TypeScript</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-800 text-sm font-medium rounded-full">Tailwind CSS</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-800 text-sm font-medium rounded-full">PostgreSQL</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-800 text-sm font-medium rounded-full">AWS</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-800 text-sm font-medium rounded-full">Docker</span>
+                        <span class="px-3 py-1 bg-gray-200 text-gray-800 text-sm font-medium rounded-full">Unit Testing (Jest)</span>
+                    </div>
+                </section>
+
+                <!-- Education Section -->
+                <section>
+                    <h2 class="text-2xl font-bold border-b-2 border-primary-blue pb-2 mb-4 text-secondary-slate">Education</h2>
+                    <div class="mb-4">
+                        <h3 class="text-lg font-semibold text-gray-900">M.S. in Computer Science</h3>
+                        <p class="text-gray-600 text-sm">Stanford University | 2018</p>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-900">B.S. in Software Engineering</h3>
+                        <p class="text-gray-600 text-sm">University of Washington | 2016</p>
+                    </div>
+                </section>
+                
+            </aside>
+
+            <!-- Right Column: Summary & Experience (1/3 width on mobile, 2/3 on desktop) -->
+            <main class="md:col-span-2 space-y-8">
+
+                <!-- Professional Summary / About Me -->
+                <section>
+                    <h2 class="text-2xl font-bold border-b-2 border-primary-blue pb-2 mb-4 text-secondary-slate">Professional Summary</h2>
+                    <p class="text-gray-700 leading-relaxed">
+                        Highly motivated and results-oriented **Senior Full Stack Developer** with 8+ years of experience designing, developing, and deploying scalable web applications. Proven expertise in the MERN/PERN stacks, focused on creating seamless user experiences and robust backend infrastructure. Dedicated to writing clean, maintainable code and mentoring junior team members. Seeking to leverage advanced technical skills to drive innovation and project success in a challenging environment.
+                    </p>
+                </section>
+
+                <!-- Experience Section -->
+                <section>
+                    <h2 class="text-2xl font-bold border-b-2 border-primary-blue pb-2 mb-4 text-secondary-slate">Work Experience</h2>
+
+                    <!-- Job 1 -->
+                    <div class="mb-6 border-l-4 border-primary-blue pl-4">
+                        <h3 class="text-xl font-semibold text-gray-900">Lead Software Architect</h3>
+                        <p class="text-secondary-slate font-medium">Tech Innovations Inc. | 2021 – Present</p>
+                        <ul class="list-disc list-inside mt-2 text-gray-700 space-y-1 ml-4">
+                            <li>Led the migration of a legacy monolithic application to a microservices architecture using **Docker** and **AWS**, reducing operational costs by 20%.</li>
+                            <li>Designed and implemented the core API gateway with **Node.js** and **Express**, handling over 1 million daily requests with 99.9% uptime.</li>
+                            <li>Mentored a team of five developers on best practices for React hooks, state management, and component testing.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Job 2 -->
+                    <div class="mb-6 border-l-4 border-primary-blue pl-4">
+                        <h3 class="text-xl font-semibold text-gray-900">Full Stack Developer</h3>
+                        <p class="text-secondary-slate font-medium">Digital Solutions Co. | 2018 – 2021</p>
+                        <ul class="list-disc list-inside mt-2 text-gray-700 space-y-1 ml-4">
+                            <li>Developed high-performance user interfaces using **React** and **Redux**, improving page load times by 40%.</li>
+                            <li>Contributed to the design and optimization of **PostgreSQL** database schemas for new product features.</li>
+                            <li>Implemented comprehensive end-to-end testing with Cypress to ensure application stability and quality assurance.</li>
+                        </ul>
+                    </div>
+                </section>
+                
+            </main>
+        </div>
+        
+    </div>
+
+</body>
+</html>

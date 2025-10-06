@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CV Home — Gemini • Claude • ChatGPT</title>
+  <style>
+    :root {
+      --accent1: #6c5ce7;
+      --accent2: #00b894;
+      --accent3: #fd79a8;
+      --bg: radial-gradient(circle at top left, #1a1a2e, #0f172a 80%);
+      --text: #f2f5fa;
+      --muted: #9aa8bf;
+      font-family: "Poppins", system-ui, sans-serif;
+      color-scheme: dark;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      letter-spacing: 1px;
+      text-align: center;
+      margin-bottom: 1rem;
+      background: linear-gradient(90deg, var(--accent1), var(--accent3));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p.subtitle {
+      font-size: 1rem;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 0 20px;
+      max-width: 900px;
+    }
+
+    .card {
+      position: relative;
+      width: 260px;
+      height: 180px;
+      background: rgba(255,255,255,0.04);
+      border-radius: 18px;
+      padding: 20px;
+      text-align: center;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, var(--color1), var(--color2));
+      opacity: 0.25;
+      transition: opacity 0.4s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    .card:hover::before {
+      opacity: 0.5;
+    }
+
+    .card h2 {
+      position: relative;
+      font-size: 1.4rem;
+      margin-top: 40px;
+    }
+    .card p {
+      position: relative;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 16px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: center;
+      width: 100%;
+    }
+
+    /* glowing animation */
+    @keyframes floaty {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+      100% { transform: translateY(0); }
+    }
+    .card { animation: floaty 6s ease-in-out infinite; }
+    .card:nth-child(2){ animation-delay: 1s; }
+    .card:nth-child(3){ animation-delay: 2s; }
+
+    @media (max-width: 700px) {
+      h1 { font-size: 1.8rem; }
+      .card { width: 85%; height: 150px; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Choose Your CV Website</h1>
+  <p class="subtitle">Select one of the profiles below to explore</p>
+
+  <div class="cards">
+    <a href="gemini.html" class="card" style="--color1: var(--accent1); --color2: #a29bfe;">
+      <h2>Gemini CV</h2>
+      <p>Creative & Modern Design</p>
+    </a>
+
+    <a href="claude.html" class="card" style="--color1: var(--accent2); --color2: #55efc4;">
+      <h2>Claude CV</h2>
+      <p>Elegant & Professional Look</p>
+    </a>
+
+    <a href="chatgpt.html" class="card" style="--color1: var(--accent3); --color2: #fab1a0;">
+      <h2>ChatGPT CV</h2>
+      <p>Minimalist & Clean Style</p>
+    </a>
+  </div>
+
+  <footer>© 2025 — CV Portfolio by A.Anduul</footer>
+</body>
+</html>
